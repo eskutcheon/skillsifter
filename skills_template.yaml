@@ -1,0 +1,128 @@
+Programming:
+  Languages:
+    - Python
+    - Java
+    - JavaScript
+    - TypeScript
+    - C++
+    - C#
+    - Go
+    - Rust
+    - Ruby
+    - PHP
+    - R
+  Paradigms:
+    - Object-Oriented Programming
+    - Functional Programming
+    - Reactive Programming
+
+Frameworks & Libraries:
+  Web:
+    - React
+    - Next.js
+    - Django
+    - Flask
+    - Spring Boot
+  Data:
+    - Pandas
+    - NumPy
+    - Dask
+    - Polars
+  Visualization:
+    - matplotlib
+    - Plotly
+    - Grafana
+
+Cloud & DevOps:
+  Platforms:
+    - AWS
+    - Azure
+    - GCP
+    - Heroku
+    - DigitalOcean
+  Containerization & Orchestration:
+    - Docker
+    - Kubernetes
+    - Nomad
+  CI/CD & IaC:
+    - GitHub Actions
+    - GitLab CI
+    - Jenkins
+    - CircleCI
+    - Terraform
+    - Pulumi
+
+Machine Learning:
+  Frameworks:
+    - TensorFlow
+    - Keras
+    - PyTorch
+    - scikit-learn
+    - XGBoost
+  Specialties:
+    - Computer Vision
+    - NLP
+    - Reinforcement Learning
+    - Time-Series Forecasting
+    - Recommender Systems
+    - MLOps
+  Deployment:
+    - ONNX
+    - TensorRT
+    - Triton Inference Server
+
+Mathematics & Statistics:
+  Calculus:
+    - Differential Calculus
+    - Integral Calculus
+  Linear Algebra:
+    - Eigen-Decomposition
+    - SVD
+  Probability & Inference:
+    - Bayesian Statistics
+    - Hypothesis Testing
+  Optimization:
+    - Gradient Descent
+    - Integer Programming
+
+Engineering:
+  Electrical:
+    - PCB Design
+    - FPGA
+    - Embedded C
+  Mechanical:
+    - CAD
+    - Finite-Element Analysis
+  Civil:
+    - AutoCAD
+    - Structural Analysis
+
+Data Platforms:
+  Databases:
+    - PostgreSQL
+    - MySQL
+    - MongoDB
+    - Redis
+    - Cassandra
+    - Snowflake
+  Streaming:
+    - Apache Kafka
+    - Apache Pulsar
+  Workflow Orchestration:
+    - Apache Airflow
+    - Prefect
+
+Security:
+  Concepts:
+    - OAuth 2.0
+    - JWT
+    - OWASP Top 10
+  Tools:
+    - Burp Suite
+    - Wireshark
+
+Other Tools & Concepts:
+  - Git
+  - Jira
+  - Agile
+  - Scrum
